@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "meetnewai": {
+      "url": "https://meetnewai.com/api/mcp"
+    }
+  }
+}
