@@ -1,5 +1,11 @@
 # MeetNewAI MCP Server & Discovery Skill
 
+[![MeetNewAI MCP](https://img.shields.io/badge/MeetNewAI-MCP_Directory-111827?style=flat-square)](https://meetnewai.com/mcp)
+[![Context7](https://img.shields.io/badge/Context7-Indexed-059669?style=flat-square)](https://context7.com/meetnewai/meetnewai-mcp)
+[![Hugging Face Datasets](https://img.shields.io/badge/HuggingFace-LLM_Pricing_Dataset-F59E0B?style=flat-square)](https://huggingface.co/datasets/jqzdev/meetnewai-llm-api-pricing)
+[![Peerlist](https://img.shields.io/badge/Peerlist-MeetNewAI-00AA45?style=flat-square)](https://peerlist.io/jqzcore/project/meetnewai)
+[![Indie Hackers](https://img.shields.io/badge/Indie_Hackers-MeetNewAI-0E2439?style=flat-square)](https://www.indiehackers.com/product/meetnewai)
+
 > Official zero-auth Streamable HTTP MCP server (`io.github.meetnewai/meetnewai-mcp`) and installable `meetnewai-discovery` Agent Skill for **Claude Code, Cursor, Codex, Antigravity, Windsurf, and Cline**.
 
 Connect your coding agent to live AI ecosystem benchmarks from **[MeetNewAI](https://meetnewai.com)**: verified AI tool profiles and pricing, real coding-agent token costs across 123 plans, live free AI API token credits, MCP install configs, and daily/weekly GitHub AI trending leaderboards.
